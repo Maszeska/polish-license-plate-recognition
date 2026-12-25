@@ -2,7 +2,7 @@
 
 A Deep Neural Networks course project at Gdańsk University of Technology. The project compares three optical character recognition (OCR) models on the task of reading Polish license plates from vehicle photographs.
 
-The [Colab notebook](license_plates_comparison.ipynb) fine-tunes a pretrained YOLO11n detector to locate plates in full images. The detected regions are passed to one of three pretrained OCR models fine-tuned on the same data. The notebook compares CRNN, TRBA, and PARSeq and includes an interactive Gradio demo.
+The [Colab notebook](polish_plate_recognition.ipynb) fine-tunes a pretrained YOLO11n detector to locate plates in full images. The detected regions are passed to one of three pretrained OCR models fine-tuned on the same data. The notebook compares CRNN, TRBA, and PARSeq and includes an interactive Gradio demo.
 
 ## Experiments
 
